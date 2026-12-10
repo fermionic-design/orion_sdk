@@ -34,7 +34,7 @@ LUT_DIR = r'../../final_lut/9.5LUTs'
 RX_PHASE_LUT_XLS = os.path.join(LUT_DIR, 'v2__rx_phase_lut__freq_9p5__gm_1__backoff_0__algo_joint_max__av_2047__bias_nom__vdd_2p7__temp_25C__step_1.xlsx')
 RX_GAIN_LUT_XLS  = os.path.join(LUT_DIR, 'chips_52_53_54_55__16ch__v2__rx_gain_lut__freq_9p5__algo_joint_max__iq_[80,96]__bias_i0_q1__vdd_2p7__temp_25C.xlsx')
 TX_PHASE_LUT_XLS = os.path.join(LUT_DIR, 'v2__tx_phase_lut__freq_9p5__gm_1__backoff_0__algo_joint_max__av_2047__bias_max__pin_10__vdd_2p7__temp_25C__chip55__ant_0123.xlsx')
-TX_GAIN_LUT_XLS  = os.path.join(LUT_DIR, 'chip_55__1ch__v2__tx_gain_lut__freq_9p5__algo_joint_max__iq_[240,188]__bias_max__pin_10__vdd_2p7__temp_25C.xlsx')
+TX_GAIN_LUT_XLS  = os.path.join(LUT_DIR, '4ch__v2__tx_gain_lut__freq_9p5__algo_joint_max__iq_[240,188]__bias_max__pin_10__vdd_2p7__temp_25C.xlsx')
 
 GAIN_STEP_DB   = 5.0    # gain change from one beam code to the next
 PHASE_STEP_DEG = 3.0    # phase change from one beam code to the next
